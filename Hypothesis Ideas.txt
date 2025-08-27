@@ -1,0 +1,11 @@
+The average flight time of US flights...?
+
+Departure delay (DepDelay) has been greater recently than the past.
+
+Planes are late more often on Saturdays than any other day.
+
+American Airlines is the most consistently late airline.
+
+More flights are delayed than on time.
+	univariate: DEP_DELAY
+	
